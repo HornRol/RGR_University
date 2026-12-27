@@ -1,0 +1,4 @@
+.guest form {
+    display: grid;
+    gap: 4px;
+}

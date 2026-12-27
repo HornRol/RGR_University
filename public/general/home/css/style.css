@@ -1,0 +1,17 @@
+.rgr .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.rgr .stat-grid article {
+    background: #202720;
+    padding: 15px;
+    border: 1px solid #4b5749;
+    border-radius: 9px;
+}
+
+.rgr .stat-grid strong {
+    display: block;
+    font-size: 24px;
+}

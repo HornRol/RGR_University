@@ -1,0 +1,107 @@
+.rgr main {
+    width: min(1100px, 94%);
+    padding: clamp(16px, 3vw, 32px);
+    margin: 30px auto;
+}
+
+.rgr label {
+    display: grid;
+    gap: 4px;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.rgr input,
+.rgr select,
+.rgr button,
+.rgr textarea {
+    padding: 9px 11px;
+    background: #202720;
+    color: #edf1e8;
+    border: 1px solid #586557;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.rgr button,
+.rgr .btn {
+    display: inline-block;
+    background: #c3cec0;
+    color: #1d2b1e;
+    cursor: pointer;
+    border: 0;
+    padding: 9px 13px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.rgr .notice {
+    padding: 10px 14px;
+    border-left: 4px solid #98b88c;
+    background: #202720;
+}
+
+.rgr .notice.error {
+    border-color: #e49a8a;
+}
+
+.rgr .table-wrap {
+    overflow-x: auto;
+    margin-block: 15px;
+}
+
+.rgr table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.rgr th,
+.rgr td {
+    text-align: left;
+    border-bottom: 1px solid #526050;
+    padding: 9px;
+    vertical-align: top;
+}
+
+.rgr th {
+    background: #283128;
+}
+
+.user-menu {
+    margin: 15px 8px;
+    border-top: 1px solid #586557;
+    padding-top: 12px;
+    font-size: 13px;
+}
+
+.user-menu button {
+    background: #c3cec0;
+    border: 0;
+    border-radius: 5px;
+    padding: 7px 12px;
+    cursor: pointer;
+    color: #1d2b1e;
+}
+
+.rgr.guest {
+    margin: 0;
+}
+
+.rgr.guest main {
+    max-width: 480px;
+    margin: 12vh auto;
+}
+
+.rgr .mini {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+
+.rgr .muted {
+    color: #b6c4b0;
+    font-size: 14px;
+}
